@@ -185,17 +185,12 @@ li + li {
   text-decoration: none;
 }
 
-.brand-badge {
-  display: inline-grid;
-  width: 42px;
-  height: 42px;
-  place-items: center;
+.brand-icon {
+  width: 46px;
+  height: 46px;
   flex: 0 0 auto;
-  color: #ffffff;
-  background: var(--brand-strong);
-  border-radius: 8px;
-  font-size: 15px;
-  font-weight: 800;
+  border-radius: 10px;
+  box-shadow: 0 8px 18px rgba(24, 44, 39, 0.16);
 }
 
 .brand-text {
